@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "NAMCC": {
     "sunrise": "07:18",
     "fajr": {
-      "athan": "06:07",
+      "athan": "06:08",
       "iqamah": "06:30"
     },
     "dhuhr": {
-      "athan": "12:26",
+      "athan": "12:27",
       "iqamah": "13:00"
     },
     "asr": {
@@ -15,8 +15,8 @@
       "iqamah": "15:45"
     },
     "maghrib": {
-      "athan": "17:33",
-      "iqamah": "17:38"
+      "athan": "17:34",
+      "iqamah": "17:39"
     },
     "isha": {
       "athan": "18:43",
@@ -24,10 +24,10 @@
     }
   },
   "ICRR": {
-    "sunrise": "07:17",
+    "sunrise": "07:18",
     "fajr": {
       "athan": "06:08",
-      "iqamah": "06:15"
+      "iqamah": "06:20"
     },
     "dhuhr": {
       "athan": "12:25",
@@ -47,7 +47,7 @@
     }
   },
   "ICP": {
-    "sunrise": "07:17",
+    "sunrise": "07:18",
     "fajr": {
       "athan": "05:52",
       "iqamah": "06:15"
@@ -57,11 +57,11 @@
       "iqamah": "14:00"
     },
     "asr": {
-      "athan": "15:53",
+      "athan": "15:54",
       "iqamah": "16:15"
     },
     "maghrib": {
-      "athan": "17:33",
+      "athan": "17:34",
       "iqamah": "17:35"
     },
     "isha": {
