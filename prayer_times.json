@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "NAMCC": {
-    "sunrise": "07:21",
+    "sunrise": "07:22",
     "fajr": {
-      "athan": "06:11",
+      "athan": "06:12",
       "iqamah": "06:30"
     },
     "dhuhr": {
@@ -11,7 +11,7 @@
       "iqamah": "13:00"
     },
     "asr": {
-      "athan": "15:16",
+      "athan": "15:17",
       "iqamah": "15:45"
     },
     "maghrib": {
@@ -20,14 +20,37 @@
     },
     "isha": {
       "athan": "18:46",
-      "iqamah": "19:00"
+      "iqamah": "19:15"
     }
   },
   "ICRR": {
     "sunrise": "07:22",
     "fajr": {
       "athan": "06:12",
-      "iqamah": "06:20"
+      "iqamah": "06:25"
+    },
+    "dhuhr": {
+      "athan": "12:29",
+      "iqamah": "14:00"
+    },
+    "asr": {
+      "athan": "15:57",
+      "iqamah": "16:45"
+    },
+    "maghrib": {
+      "athan": "17:34",
+      "iqamah": "17:39"
+    },
+    "isha": {
+      "athan": "18:45",
+      "iqamah": "19:15"
+    }
+  },
+  "ICP": {
+    "sunrise": "07:22",
+    "fajr": {
+      "athan": "05:56",
+      "iqamah": "06:30"
     },
     "dhuhr": {
       "athan": "12:28",
@@ -35,38 +58,37 @@
     },
     "asr": {
       "athan": "15:56",
-      "iqamah": "16:45"
+      "iqamah": "16:15"
     },
     "maghrib": {
-      "athan": "17:33",
-      "iqamah": "17:38"
+      "athan": "17:36",
+      "iqamah": "17:37"
     },
     "isha": {
-      "athan": "18:45",
-      "iqamah": "19:15"
+      "athan": "18:59",
+      "iqamah": "19:30"
     }
   },
-  "ICP": null,
   "notifications": {
     "fajr": {
-      "earliest_athan": "06:11",
-      "earliest_masjid": "NAMCC",
-      "notify_at": "05:56"
+      "earliest_athan": "05:56",
+      "earliest_masjid": "ICP",
+      "notify_at": "05:41"
     },
     "dhuhr": {
       "earliest_athan": "12:28",
-      "earliest_masjid": "ICRR",
+      "earliest_masjid": "ICP",
       "notify_at": "12:13"
     },
     "asr": {
-      "earliest_athan": "15:16",
+      "earliest_athan": "15:17",
       "earliest_masjid": "NAMCC",
-      "notify_at": "15:01"
+      "notify_at": "15:02"
     },
     "maghrib": {
-      "earliest_athan": "17:33",
+      "earliest_athan": "17:34",
       "earliest_masjid": "ICRR",
-      "notify_at": "17:18"
+      "notify_at": "17:19"
     },
     "isha": {
       "earliest_athan": "18:45",
