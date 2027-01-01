@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "NAMCC": {
     "sunrise": "07:27",
     "fajr": {
@@ -11,22 +11,22 @@
       "iqamah": "13:00"
     },
     "asr": {
-      "athan": "15:23",
+      "athan": "15:24",
       "iqamah": "15:45"
     },
     "maghrib": {
-      "athan": "17:43",
-      "iqamah": "17:48"
+      "athan": "17:44",
+      "iqamah": "17:49"
     },
     "isha": {
-      "athan": "18:53",
+      "athan": "18:54",
       "iqamah": "19:15"
     }
   },
   "ICRR": {
-    "sunrise": "07:27",
+    "sunrise": "07:28",
     "fajr": {
-      "athan": "06:17",
+      "athan": "06:18",
       "iqamah": "06:30"
     },
     "dhuhr": {
@@ -34,20 +34,20 @@
       "iqamah": "14:00"
     },
     "asr": {
-      "athan": "16:04",
+      "athan": "16:05",
       "iqamah": "16:45"
     },
     "maghrib": {
-      "athan": "17:41",
-      "iqamah": "17:46"
+      "athan": "17:42",
+      "iqamah": "17:47"
     },
     "isha": {
-      "athan": "18:52",
+      "athan": "18:53",
       "iqamah": "19:15"
     }
   },
   "ICP": {
-    "sunrise": "07:27",
+    "sunrise": "07:28",
     "fajr": {
       "athan": "06:02",
       "iqamah": "06:30"
@@ -57,12 +57,12 @@
       "iqamah": "14:00"
     },
     "asr": {
-      "athan": "16:03",
+      "athan": "16:04",
       "iqamah": "16:30"
     },
     "maghrib": {
-      "athan": "17:43",
-      "iqamah": "17:43"
+      "athan": "17:44",
+      "iqamah": "17:47"
     },
     "isha": {
       "athan": "19:06",
@@ -81,19 +81,19 @@
       "notify_at": "12:19"
     },
     "asr": {
-      "earliest_athan": "15:23",
+      "earliest_athan": "15:24",
       "earliest_masjid": "NAMCC",
-      "notify_at": "15:08"
+      "notify_at": "15:09"
     },
     "maghrib": {
-      "earliest_athan": "17:41",
+      "earliest_athan": "17:42",
       "earliest_masjid": "ICRR",
-      "notify_at": "17:26"
+      "notify_at": "17:27"
     },
     "isha": {
-      "earliest_athan": "18:52",
+      "earliest_athan": "18:53",
       "earliest_masjid": "ICRR",
-      "notify_at": "18:37"
+      "notify_at": "18:38"
     }
   }
 }
